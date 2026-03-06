@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/openclaw-sentinel-todo/',
+  base: '/todoapp-build-by-ai/',
   plugins: [react()],
   test: {
     environment: 'jsdom',
